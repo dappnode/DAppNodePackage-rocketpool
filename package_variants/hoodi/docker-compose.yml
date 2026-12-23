@@ -1,0 +1,11 @@
+services:
+  rocketpool:
+    build:
+      args:
+        NETWORK: hoodi
+    volumes:
+      - rocketpool-testnet:/rocketpool
+    environment:
+      NETWORK: hoodi
+volumes:
+  rocketpool-testnet: {}

@@ -1,0 +1,13 @@
+{
+  "name": "rocketpool.dnp.dappnode.eth",
+  "version": "0.1.8",
+  "links": {
+    "ui": "http://rocketpool.dappnode/"
+  },
+  "globalEnvs": [
+    {
+      "envs": ["EXECUTION_CLIENT_MAINNET", "CONSENSUS_CLIENT_MAINNET"],
+      "services": ["rocketpool"]
+    }
+  ]
+}

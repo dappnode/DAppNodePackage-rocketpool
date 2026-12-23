@@ -1,0 +1,11 @@
+services:
+  rocketpool:
+    build:
+      args:
+        NETWORK: mainnet
+    volumes:
+      - rocketpool:/rocketpool
+    environment:
+      NETWORK: mainnet
+volumes:
+  rocketpool: {}

@@ -1,6 +1,4 @@
 {
-  "name": "rocketpool.dnp.dappnode.eth",
-  "version": "0.1.8",
   "upstream": [
     {
       "repo": "rocket-pool/smartnode",
@@ -14,20 +12,13 @@
   "author": "dappnode",
   "categories": ["Developer tools"],
   "links": {
-    "ui": "http://rocketpool.dappnode/",
     "homepage": "https://rocketpool.net/"
   },
-  "globalEnvs": [
-    {
-      "envs": ["EXECUTION_CLIENT_MAINNET", "CONSENSUS_CLIENT_MAINNET"],
-      "services": ["rocketpool.dnp.dappnode.eth"]
-    }
-  ],
   "backup": [
     {
       "name": "data",
       "path": "/rocketpool/data",
-      "service": "rocketpool.dnp.dappnode.eth"
+      "service": "rocketpool"
     }
   ],
   "license": "GLP-3.0"

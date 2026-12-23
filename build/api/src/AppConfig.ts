@@ -9,6 +9,7 @@ interface Config {
   beaconchaInUrl: string;
   explorerUrl: string;
   package: string;
+  feeRecipient: string;
 }
 
 class AppConfig {
@@ -29,6 +30,10 @@ class AppConfig {
       beaconchaInUrl: `https://${networkPrefix}beaconcha.in`,
       explorerUrl: `https://${networkPrefix}etherscan.io`,
       package: isMainnet ? `rocketpool.dnp.dappnode` : `rocketpool-testnet.public.dappnode`,
+      // Rocket Pool smoothing pool address of each network
+      feeRecipient: isMainnet
+        ? "0xd4e96ef8eee8678dbff4d535e033ed1a4f7605b7"
+        : "0xa347c391bc8f740caba37672157c8aacd08ac567",
     };
   }
 
