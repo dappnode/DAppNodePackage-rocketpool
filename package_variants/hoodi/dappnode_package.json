@@ -1,0 +1,16 @@
+{
+  "name": "rocketpool-testnet.public.dappnode.eth",
+  "version": "0.1.11",
+  "links": {
+    "ui": "http://rocketpool-testnet.public.dappnode/"
+  },
+  "dependencies": {
+    "web3signer-hoodi.dnp.dappnode.eth": "latest"
+  },
+  "globalEnvs": [
+    {
+      "envs": ["EXECUTION_CLIENT_HOODI", "CONSENSUS_CLIENT_HOODI"],
+      "services": ["rocketpool"]
+    }
+  ]
+}

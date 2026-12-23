@@ -1,18 +1,11 @@
 version: "3.4"
 services:
-  rocketpool.dnp.dappnode.eth:
-    image: rocketpool.dnp.dappnode.eth:0.1.0
+  rocketpool:
     build:
       context: ./build
       args:
         UPSTREAM_VERSION: v1.19.3
-        NETWORK: mainnet
-    volumes:
-      - rocketpool:/rocketpool
     environment:
-      - NETWORK=mainnet
-      - WALLET_PASSWORD=
-      - EXTRA_OPTS=
+      WALLET_PASSWORD: ""
+      EXTRA_OPTS: ""
     restart: unless-stopped
-volumes:
-  rocketpool: {}
